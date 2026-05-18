@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -24,3 +25,8 @@ dependencyResolutionManagement {
 
 rootProject.name = "EDex"
 include(":app")
+include(":core:domain")
+include(":core:data")
+include(":core:database")
+include(":core:presentation")
+include(":core:design-system")
